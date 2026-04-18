@@ -2,4 +2,4 @@
 
 | Feature | Status |
 |---------|--------|
-| FEAT-000001 — Get Books | In Progress |
+| FEAT-000001 — Get Books | Done |

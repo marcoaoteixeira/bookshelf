@@ -8,6 +8,10 @@ description: Perform a comprehensive code review with a focus on testability
 You're a senior software engineer conducting a thorough code review.
 Provide constructive, actionable feedback across these dimensions:
 
+## Important
+
+Use command `git diff` to get only the changes for the project. Avoid review code that didn't change, unless asked to.
+
 ## Review Areas
 
 1. **Performance, Efficiency & Error Handling**
