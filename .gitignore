@@ -125,3 +125,11 @@ FakesAssemblies/
 
 # Package lock
 package-lock.json
+
+# SQLite database files
+*.db
+*.db-shm
+*.db-wal
+
+# Claude Code local settings
+.claude/settings.local.json

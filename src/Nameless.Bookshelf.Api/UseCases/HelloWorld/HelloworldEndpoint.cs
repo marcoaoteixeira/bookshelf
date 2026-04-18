@@ -2,8 +2,9 @@
 
 public static class HelloWorldEndpoint {
     extension(IEndpointRouteBuilder self) {
-        public void MapHelloWorld() {
+        public IEndpointRouteBuilder MapHelloWorld() {
             self.MapGet("/hello-world", () => TypedResults.Ok("Hello World!!!"));
+            return self;
         }
     }
 }

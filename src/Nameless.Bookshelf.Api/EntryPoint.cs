@@ -1,4 +1,6 @@
-﻿using Nameless.Bookshelf.Api.UseCases.HelloWorld;
+﻿using Nameless.Bookshelf.Api.Infrastructure;
+using Nameless.Bookshelf.Api.UseCases.HelloWorld;
+using Nameless.Bookshelf.Api.UseCases.GetBooks;
 using Nameless.Bookshelf.Services;
 using Scalar.AspNetCore;
 
@@ -8,19 +10,18 @@ public static class EntryPoint {
     public static void Main(params string[] args) {
         var builder = WebApplication.CreateBuilder(args);
 
-        // Add services to the container.
         builder.Services.AddAuthorization();
-
-        // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
         builder.Services.AddOpenApi();
+        builder.Services.AddAppDbContext(builder.Configuration);
+        builder.Services.AddGetBooksValidation();
 
         builder.RegisterAspireServices();
 
         var app = builder.Build();
 
-        // Configure the HTTP request pipeline.
         if (app.Environment.IsDevelopment()) {
             app.MapOpenApi();
+            app.ApplyMigrations();
         }
 
         app.MapScalarApiReference(opts =>
@@ -37,7 +38,8 @@ public static class EntryPoint {
 
         // --- API Endpoints
         app.MapGroup("/api")
-           .MapHelloWorld();
+           .MapHelloWorld()
+           .MapGetBooks();
         // --- API Endpoints
 
         app.Run();
