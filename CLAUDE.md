@@ -79,17 +79,16 @@ When asked to implement a feature, follow these steps **in order**. Do not skip 
 
 | # | Step | Action |
 |---|------|--------|
-| 1 | **Hold** | Do not write any code yet |
+| 1 | **Branch** | Create branch `feature/BOOKSHELF-FEAT_NUMBER-<slug>` from `master` — confirm name with user first |
 | 2 | **Brainstorm** | Ask relevant clarifying questions |
 | 3 | **Spec** | Create `specs/features/FEAT-XXX-<slug>.md` |
 | 4 | **Plan** | Create `specs/plans/FEAT-XXX-<slug>.md` |
 | 5 | **Explain** | Describe changes, rationale, order, and edge cases in plain language |
-| 6 | **Branch** | Create branch `feature/BOOKSHELF-FEAT_NUMBER-<slug>` from `main` — confirm name with user first |
-| 7 | **Implement** | TDD approach — write tests first |
-| 8 | **Review** | Run `/code-reviewer` skill; fix all 🔴 Critical Issues |
-| 9 | **Check-in** | Ask user to review the code |
-| 10 | **Commit** | On approval, commit using Conventional Commits: `feat(BOOKSHELF-FEAT_NUMBER): message` — max 120 chars |
-| 11 | **Close** | Mark feature as `Done` in `specs/README.md` |
+| 6 | **Implement** | TDD approach — write tests first |
+| 7 | **Review** | Run `/code-reviewer` skill; fix all 🔴 Critical Issues |
+| 8 | **Check-in** | Ask user to review the code |
+| 9 | **Commit** | On approval, commit using Conventional Commits: `feat(BOOKSHELF-FEAT_NUMBER): message` — max 120 chars |
+| 10 | **Close** | Mark feature as `Done` in `specs/README.md` |
 
 ### Brainstorm Checklist
 When designing a solution, always consider:
