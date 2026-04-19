@@ -30,5 +30,12 @@ public static class AppDbContextExtensions {
             db.Database.Migrate();
             return self;
         }
+
+        public WebApplication SeedData() {
+            using var scope = self.Services.CreateScope();
+            var db = scope.ServiceProvider.GetRequiredService<AppDbContext>();
+            DataSeeder.Seed(db);
+            return self;
+        }
     }
 }

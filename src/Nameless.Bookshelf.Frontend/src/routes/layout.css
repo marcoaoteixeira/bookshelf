@@ -1,3 +1,13 @@
 @import 'tailwindcss';
 @plugin '@tailwindcss/forms';
 @plugin '@tailwindcss/typography';
+
+@theme {
+	--color-accent: #d4916e;
+	--color-sidebar: #1a1a1a;
+	--color-card: #ede6dc;
+	--color-surface: #f3ebe2;
+	--color-muted: #6b6b6b;
+	--font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+	--font-serif: 'Playfair Display', ui-serif, Georgia, serif;
+}
